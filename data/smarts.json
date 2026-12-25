@@ -1,0 +1,18 @@
+{
+  "alkane": "[CX4]",
+  "alkene": "[CX3]=[CX3]",
+  "aromatic": "[$([cX3](:*):*),$([cX2+](:*):*)]",
+  "alcohol": "[OX2H]",
+  "organohalide": "[#6][F,Cl,Br,I]",
+  "ester": "[#6][CX3](=O)[OX2H0][#6]",
+  "ketone": "[#6][CX3](=O)[#6]",
+  "carboxylic_acid": "[CX3](=O)[OX2H1]",
+  "ether": "[OX2;!$(OC=O)]([#6])[#6]",
+  "amine": "[NX3;!$(NC=O)]",
+  "amide": "[NX3][CX3](=[OX1])[#6]",
+  "nitrile": "[NX1]#[CX2]",
+  "nitro": "[$([NX3](=O)=O),$([NX3+](=O)[O-])][!#8]",
+  "ortho": "*-!:aa-!:*",
+  "meta": "*-!:aaa-!:*",
+  "para": "*-!:aaaa-!:*"
+}
