@@ -1,4 +1,4 @@
-# CrossPhaseIR
+# PhaseBridge-IR
 
 PhaseBridge-IR identifies 16 functional groups from a single infrared spectrum after gas-phase pretraining and solid- or liquid-phase adaptation.
 
@@ -23,3 +23,7 @@ python evaluate.py --phase solid --budget 5
 ```
 
 The example runs five folds for one seed and draw. Use `python train.py --help` for baselines and other budgets. Model weights are trained locally.
+
+## License
+
+The PhaseBridge-IR source code is released under the [MIT License](LICENSE). The original NIST spectra and molecular structures are outside the scope of this license.
